@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kang Minseo — 2026 Design Portfolio</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f7f7f6;
+      color: #141414;
+      word-break: keep-all;
+    }
+    .project-card {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-4px);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-neutral-900 selection:text-white">
+
+  <!-- 상단 네비게이션 -->
+  <header class="sticky top-0 z-40 border-b border-neutral-200/80 bg-[#f7f7f6]/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <a href="#top" class="flex items-center gap-2 text-sm font-bold tracking-tight text-neutral-900">
+        <span class="inline-block h-2.5 w-2.5 bg-neutral-900"></span>
+        KANG MINSEO
+      </a>
+
+      <nav class="hidden items-center gap-8 text-sm font-medium text-neutral-600 sm:flex">
+        <a href="#projects" class="transition hover:text-neutral-900">Projects (6)</a>
+        <a href="#about" class="transition hover:text-neutral-900">About</a>
+        <a href="#contact" class="transition hover:text-neutral-900">Contact</a>
+      </nav>
+
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        aria-label="메뉴 열기"
+        class="inline-flex items-center justify-center rounded-lg border border-neutral-200 bg-white p-2 text-neutral-700 hover:bg-neutral-100 sm:hidden"
+      >
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden border-t border-neutral-200 bg-white px-6 py-4 sm:hidden">
+      <div class="flex flex-col gap-3 text-sm font-medium text-neutral-700">
+        <a href="#projects" class="mobile-nav-link py-1 hover:text-neutral-900">Projects (6)</a>
+        <a href="#about" class="mobile-nav-link py-1 hover:text-neutral-900">About</a>
+        <a href="#contact" class="mobile-nav-link py-1 hover:text-neutral-900">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="mx-auto max-w-6xl px-6">
+    <!-- 히어로 섹션 (PDF 2페이지 QUESTION THE FAMILIAR 모티브) -->
+    <section class="py-16 sm:py-24">
+      <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end">
+        <div class="lg:col-span-8">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-500">
+            2026 Design Portfolio · Industrial &amp; UX Design
+          </p>
+          <h1 class="mt-4 text-4xl font-extrabold tracking-tight text-neutral-900 sm:text-6xl sm:leading-[1.05]">
+            QUESTION THE<br />FAMILIAR
+          </h1>
+          <p class="mt-6 max-w-2xl text-base leading-relaxed text-neutral-600 sm:text-lg">
+            익숙한 제품과 환경도 당연하게 받아들이기보다 왜 이런 방식이어야 하는지 질문하며 구조적으로 바라봅니다. 인터랙션, 형태, 공간, 소재를 연결해 새로운 디자인 경험으로 발전시키는 디자이너 강민서입니다.
+          </p>
+        </div>
+
+        <!-- 웹 초안(PDF 45p)의 About / Projects 바로가기 카드 -->
+        <div class="grid grid-cols-2 gap-3 lg:col-span-4">
+          <a
+            href="#projects"
+            class="group flex flex-col justify-between rounded-2xl bg-neutral-900 p-5 text-white transition hover:bg-neutral-800"
+          >
+            <span class="text-xs font-medium text-neutral-400">01 — 06</span>
+            <div class="mt-6">
+              <p class="text-lg font-bold">Projects</p>
+              <p class="mt-1 text-xs text-neutral-300 group-hover:translate-x-0.5 transition">6개 작업물 보기 →</p>
+            </div>
+          </a>
+          <a
+            href="#about"
+            class="group flex flex-col justify-between rounded-2xl border border-neutral-300 bg-white p-5 text-neutral-900 transition hover:border-neutral-900"
+          >
+            <span class="text-xs font-medium text-neutral-400">Profile</span>
+            <div class="mt-6">
+              <p class="text-lg font-bold">About</p>
+              <p class="mt-1 text-xs text-neutral-500 group-hover:translate-x-0.5 transition">이력 &amp; 스킬 →</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 프로젝트 6개 섹션 (PDF 4p Contents & 47p 웹 초안 반영) -->
+    <section id="projects" class="scroll-mt-20 border-t border-neutral-200 py-14 sm:py-20">
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-400">Contents · 01–06</p>
+          <h2 class="mt-1 text-2xl font-bold tracking-tight text-neutral-900 sm:text-3xl">Selected Projects</h2>
+        </div>
+
+        <div id="filter-group" class="flex flex-wrap gap-2">
+          <button type="button" data-filter="all" class="filter-btn rounded-full bg-neutral-900 px-3.5 py-1.5 text-xs font-medium text-white transition">
+            All (6)
+          </button>
+          <button type="button" data-filter="Product" class="filter-btn rounded-full border border-neutral-200 bg-white px-3.5 py-1.5 text-xs font-medium text-neutral-600 transition hover:border-neutral-400">
+            Product &amp; Living
+          </button>
+          <button type="button" data-filter="UX" class="filter-btn rounded-full border border-neutral-200 bg-white px-3.5 py-1.5 text-xs font-medium text-neutral-600 transition hover:border-neutral-400">
+            UX &amp; Interaction
+          </button>
+          <button type="button" data-filter="CMF" class="filter-btn rounded-full border border-neutral-200 bg-white px-3.5 py-1.5 text-xs font-medium text-neutral-600 transition hover:border-neutral-400">
+            CMF &amp; AI
+          </button>
+        </div>
+      </div>
+
+      <!-- 6개 프로젝트 그리드 -->
+      <div id="project-grid" class="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+    </section>
+
+    <!-- About 섹션 (PDF 3p 내용 전체 반영) -->
+    <section id="about" class="scroll-mt-20 border-t border-neutral-200 py-14 sm:py-20">
+      <div class="overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <!-- 좌측 다크 철학 패널 -->
+          <div class="flex flex-col justify-between bg-neutral-900 p-8 text-white sm:p-10 lg:col-span-5">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-400">Philosophy</p>
+              <h2 class="mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">
+                ‘QUESTION<br />THE FAMILIAR’
+              </h2>
+              <p class="mt-2 text-sm font-medium text-neutral-300">‘익숙한 것들에 질문을 던지는 디자이너’</p>
+            </div>
+
+            <div class="mt-8 space-y-4 text-sm leading-relaxed text-neutral-300">
+              <p>
+                다른 분야에서의 경험을 통해, 문제를 여러 관점에서 관찰하고 그 안의 원인과 관계를 찾아가는 과정을 좋아합니다.
+              </p>
+              <p>
+                익숙한 제품과 환경도 당연하게 받아들이기보다 왜 이런 방식이어야 하는지 질문하며 구조적으로 바라봅니다.
+              </p>
+              <p>
+                그 과정에서 인터랙션, 형태, 공간, 소재 등 적절한 방법을 찾아 새로운 디자인 경험으로 발전시키는 것이 저의 강점입니다.
+              </p>
+            </div>
+          </div>
+
+          <!-- 우측 이력 및 스킬 패널 -->
+          <div class="space-y-8 p-8 sm:p-10 lg:col-span-7">
+            <div class="grid grid-cols-1 gap-8 sm:grid-cols-2">
+              <!-- Education -->
+              <div>
+                <h3 class="text-sm font-bold uppercase tracking-wider text-neutral-900">Education</h3>
+                <dl class="mt-4 space-y-3 text-sm">
+                  <div class="flex gap-3">
+                    <dt class="w-16 shrink-0 font-medium text-neutral-400">2021.2.</dt>
+                    <dd class="text-neutral-700">서울고등학교 과학중점반 졸업</dd>
+                  </div>
+                  <div class="flex gap-3">
+                    <dt class="w-16 shrink-0 font-medium text-neutral-400">2021.3.</dt>
+                    <dd class="text-neutral-700">홍익대학교 서울캠퍼스자율전공(자연)</dd>
+                  </div>
+                  <div class="flex gap-3">
+                    <dt class="w-16 shrink-0 font-medium text-neutral-400">2028.2.</dt>
+                    <dd class="text-neutral-700">홍익대학교 미술대학 산업디자인학과 전공</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <!-- Exhibition -->
+              <div>
+                <h3 class="text-sm font-bold uppercase tracking-wider text-neutral-900">Exhibition</h3>
+                <dl class="mt-4 space-y-3 text-sm">
+                  <div class="flex gap-3">
+                    <dt class="w-16 shrink-0 font-medium text-neutral-400">2022.9.</dt>
+                    <dd class="text-neutral-700">
+                      홍익대 산업디자인 공간, 제품, 운송 소모임 연합전시
+                      <span class="mt-0.5 block text-xs text-neutral-400">제품 디자인 참여 (@hongik.id.summershow)</span>
+                    </dd>
+                  </div>
+                  <div class="flex gap-3">
+                    <dt class="w-16 shrink-0 font-medium text-neutral-400">2026.9.</dt>
+                    <dd class="text-neutral-700">
+                      홍익대 산업디자인 AI 소모임, 시각디자인 소모임 연합전시
+                      <span class="mt-0.5 block text-xs text-neutral-400">제품 디자인 및 브랜딩 참여 (@wedocr8)</span>
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+
+            <!-- Activities -->
+            <div class="border-t border-neutral-100 pt-6">
+              <h3 class="text-sm font-bold uppercase tracking-wider text-neutral-900">Activities</h3>
+              <dl class="mt-4 space-y-3 text-sm">
+                <div class="flex gap-4">
+                  <dt class="w-16 shrink-0 font-medium text-neutral-400">2022.3.</dt>
+                  <dd class="text-neutral-700">
+                    홍익대 산업디자인 제품디자인 소모임 STUDIO I
+                    <span class="mt-0.5 block text-xs text-neutral-400">제품, 공간, 운송디자인 연합전시, 툴스터디 워크숍 등</span>
+                  </dd>
+                </div>
+                <div class="flex gap-4">
+                  <dt class="w-16 shrink-0 font-medium text-neutral-400">2022.11.</dt>
+                  <dd class="text-neutral-700">
+                    서울대, 홍익대, 국민대, 건국대 연합 디자인 워크숍
+                    <span class="mt-0.5 block text-xs text-neutral-400">제품 디자인 참여 (@thedot2023)</span>
+                  </dd>
+                </div>
+                <div class="flex gap-4">
+                  <dt class="w-16 shrink-0 font-medium text-neutral-400">2026.3.</dt>
+                  <dd class="text-neutral-700">
+                    홍익대 산업디자인 AI 소모임 CR8
+                    <span class="mt-0.5 block text-xs text-neutral-400">Claude, Higgsfield 등 AI 활용 툴 스터디 및 워크숍 활동 등</span>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+
+            <!-- Skills -->
+            <div class="border-t border-neutral-100 pt-6">
+              <h3 class="text-sm font-bold uppercase tracking-wider text-neutral-900">Skills</h3>
+              <div id="skills-container" class="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact 섹션 -->
+    <section id="contact" class="scroll-mt-20 border-t border-neutral-200 py-14 sm:py-20">
+      <div class="flex flex-col justify-between gap-6 rounded-3xl bg-neutral-900 p-8 text-white sm:flex-row sm:items-center sm:p-12">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-400">Contact</p>
+          <h2 class="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">Kang Minseo · 강민서</h2>
+          <p class="mt-2 text-sm text-neutral-300">+82 010 5247 5707</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <button
+            id="copy-email-btn"
+            type="button"
+            class="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-neutral-900 transition hover:bg-neutral-200"
+          >
+            peter52475707@gmail.com
+            <svg class="h-4 w-4 text-neutral-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-neutral-200 py-8 text-center text-xs text-neutral-500">
+    &copy; 2026 Kang Minseo. All rights reserved.
+  </footer>
+
+  <!-- 프로젝트 상세 모달 -->
+  <div
+    id="project-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div class="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-3xl bg-white p-6 shadow-2xl sm:p-8">
+      <button
+        id="modal-close-btn"
+        type="button"
+        aria-label="닫기"
+        class="sticky float-right top-0 z-10 rounded-full border border-neutral-200 bg-white p-2 text-neutral-500 transition hover:bg-neutral-100 hover:text-neutral-900"
+      >
+        <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="flex flex-wrap items-center gap-2 text-xs font-medium text-neutral-500">
+        <span id="modal-num" class="font-bold text-neutral-900"></span>
+        <span>·</span>
+        <span id="modal-category" class="rounded-full bg-neutral-100 px-3 py-1 text-neutral-700"></span>
+        <span id="modal-type"></span>
+      </div>
+
+      <h3 id="modal-title" class="mt-3 text-2xl font-extrabold tracking-tight text-neutral-900 sm:text-3xl"></h3>
+      <p id="modal-summary" class="mt-3 text-sm leading-relaxed text-neutral-600 sm:text-base"></p>
+
+      <!-- 메타 정보 -->
+      <div class="mt-6 grid grid-cols-1 gap-4 rounded-2xl bg-neutral-50 p-4 text-sm sm:grid-cols-3">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-neutral-400">Role</p>
+          <p id="modal-role" class="mt-1 font-medium text-neutral-800"></p>
+        </div>
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-neutral-400">Date</p>
+          <p id="modal-date" class="mt-1 font-medium text-neutral-800"></p>
+        </div>
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-neutral-400">Focus</p>
+          <p id="modal-focus" class="mt-1 font-medium text-neutral-800"></p>
+        </div>
+      </div>
+
+      <!-- 이미지 슬롯 (GitHub images/ 폴더에 넣으면 자동 표시, 없으면 안내 배너) -->
+      <div id="modal-image-box" class="mt-6 overflow-hidden rounded-2xl border border-neutral-200"></div>
+
+      <!-- Background / Concept / Solution -->
+      <div class="mt-6 space-y-5">
+        <div>
+          <h4 class="text-sm font-bold text-neutral-900">Background</h4>
+          <p id="modal-background" class="mt-1.5 text-sm leading-relaxed text-neutral-600"></p>
+        </div>
+        <div>
+          <h4 class="text-sm font-bold text-neutral-900">Design Concept &amp; Solution</h4>
+          <p id="modal-solution" class="mt-1.5 text-sm leading-relaxed text-neutral-600"></p>
+        </div>
+        <div id="modal-link-wrap" class="hidden pt-2">
+          <a
+            id="modal-ext-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-full bg-neutral-900 px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-neutral-800"
+          >
+            관련 웹사이트 보기 ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 복사 완료 토스트 -->
+  <div
+    id="toast"
+    class="pointer-events-none fixed bottom-6 left-1/2 z-50 -translate-x-1/2 translate-y-4 rounded-full bg-neutral-900 px-4 py-2.5 text-xs font-medium text-white opacity-0 shadow-lg transition-all duration-300"
+  >
+    이메일 주소가 복사되었습니다!
+  </div>
+
+  <script>
+    // 6개 프로젝트 데이터 (PDF 수정본 기준)
+    // 이미지 사용법: GitHub 저장소 안에 images 폴더를 만들고 아래 imagePath 이름대로 JPG/PNG를 넣으면 자동으로 이미지가 표시됩니다.
+    const PROJECTS = [
+      {
+        num: '01',
+        id: 'troop',
+        title: 'TROOP',
+        subtitle: 'Product / Interaction',
+        filterGroup: 'UX',
+        type: 'Team Project',
+        role: 'Product Design 70% / Branding 30%',
+        date: '2022.05 ~ 2022.09',
+        focus: 'Interaction Design · Product Design',
+        imagePath: 'images/01-troop.jpg',
+        accent: 'from-[#535459] via-[#6e403e] to-[#964F4C]',
+        summary: '복잡한 인터페이스로 진입장벽이 높았던 신디사이저를 직관적인 신체 인터랙션으로 재해석해, 초보자도 쉽게 음악을 만들고 편집할 수 있는 새로운 음악 제작 경험을 제안했습니다.',
+        background: '기존 신디사이저는 수많은 노브와 케이블, 난해한 인터페이스로 인해 처음 접하는 입문자가 이해하고 조작하기 어렵다는 높은 진입장벽을 가지고 있었습니다.',
+        solution: '반복되는 전자음악의 사운드 구조에서 영감을 받아 컨베이어 벨트와 트랙 이미지를 제품 형태에 적용했습니다. Press(Taping), Rotate(Wheel), Slide 같은 직관적 손동작 인터랙션과 단계적 모바일 UI 가이드를 결합했습니다.'
+      },
+      {
+        num: '02',
+        id: 'alonus',
+        title: 'ALONUS',
+        subtitle: 'UX / Wearable',
+        filterGroup: 'UX',
+        type: 'Team Project',
+        role: 'Product Design 80% / UX Design 50%',
+        date: '2022.03 ~ 2022.06',
+        focus: 'UX Design · Wearable Product Design',
+        imagePath: 'images/02-alonus.jpg',
+        accent: 'from-slate-900 via-blue-950 to-indigo-900',
+        summary: '혼자만의 자유를 원하면서도 타인과 연결되고 싶은 1인 가구의 상반된 니즈에서 출발해, AR 글래스와 공간감 있는 사운드로 같은 공간을 공유하는 듯한 경험을 제안했습니다.',
+        background: '1·2인 가구 대상 정량·정성 리서치(설문, 7점 리커트 척도, 포토 다이어리) 결과, "자유롭게 혼자 있고 싶지만 완전히 혼자이고 싶지는 않다"는 핵심 인사이트를 도출했습니다.',
+        solution: '일반 안경에 가까운 부담 없는 AR 글래스 형태를 디자인하고, 가상 공유 공간 ROOM에서 콘텐츠를 함께 보며 사운드 패닝과 AR 이모티콘으로 잔잔한 존재감을 주고받도록 설계했습니다.'
+      },
+      {
+        num: '03',
+        id: 'soom',
+        title: 'SOOM',
+        subtitle: 'Living / Contextual',
+        filterGroup: 'Product',
+        type: 'Personal Project',
+        role: 'Product Design 100%',
+        date: '2025.03 ~ 2025.06',
+        focus: 'Living Product Design · Contextual Design',
+        imagePath: 'images/03-soom.jpg',
+        accent: 'from-neutral-300 via-stone-200 to-neutral-100',
+        lightCard: true,
+        summary: '기계적이고 강한 인상을 주는 기존 데스크톱 PC를 생활 공간과 자연스럽게 어우러지는 가구 같은 오브제로 다시 바라본 프로젝트입니다.',
+        background: '강한 RGB 조명과 투박한 기계적 형태의 기존 데스크톱 PC는 일상적인 주거 인테리어와 시각적으로 충돌하는 경우가 많았습니다.',
+        solution: 'Contextual(공간 조화), Intimate(친숙함), Comfort(차분함)을 키워드로 외부 조작부와 상태 표시를 최소화하고, 내부 접근 구조와 측면을 깔끔하게 분리해 생활 공간에 자연스럽게 스며드는 PC 케이스를 완성했습니다.'
+      },
+      {
+        num: '04',
+        id: 'midtown',
+        title: 'MIDTOWN',
+        subtitle: 'Living Product Design',
+        filterGroup: 'Product',
+        type: 'Team Project',
+        role: 'Product Design 50%',
+        date: '2025.03 ~ 2025.06',
+        focus: 'Desk Organizing System',
+        imagePath: 'images/04-midtown.jpg',
+        accent: 'from-zinc-800 via-neutral-700 to-amber-500',
+        summary: '책상 위의 혼잡을 단순 수납 문제가 아닌 물건과 작업 영역이 한 평면에 겹치는 공간 구조 문제로 보고, 책상 주변에 새로운 수납 계층을 만드는 데스크 오거나이저입니다.',
+        background: '책상을 A–F 영역으로 사용 빈도와 흐름에 따라 매핑(DeskMapping)한 결과, 빈도가 가장 높은 중심 작업 영역(D, 60~80%)과 주변 수납이 겹치며 혼잡이 발생함을 확인했습니다.',
+        solution: '스테인리스 판재 레이저 커팅, 절곡, 탭 가공 및 마감까지 직접 프로토타이핑하여 데스크 매트 매거진 랙(Desk Mat Magazine Rack)과 케이블 오거나이저(Cable Organizer) 시스템을 구현했습니다.'
+      },
+      {
+        num: '05',
+        id: 'grit',
+        title: 'GRIT',
+        subtitle: 'CMF / AI Visual',
+        filterGroup: 'CMF',
+        type: 'Team Project',
+        role: 'Visualizing 60% / AI & CMF Experiment 80%',
+        date: '2026.07 ~ 2026.09',
+        focus: 'Branding · CMF Experiment · AI',
+        imagePath: 'images/05-grit.jpg',
+        accent: 'from-stone-900 via-emerald-950 to-neutral-800',
+        summary: '형태와 재질이 유사하게 표준화된 클라이밍 홀드를 손과 신체가 직접 경험하는 촉각적 오브제로 재정의하고, AI 탐색과 실제 CMF 소재 실험을 결합한 프로젝트입니다.',
+        background: '실내 클라이밍 홀드가 원색과 거친 플라스틱 중심으로 획일화되면서, 자연 암벽에서 느끼던 다양한 물성과 촉각의 차이가 사라졌다는 문제의식에서 출발했습니다.',
+        solution: 'AI로 형태와 표면 변수를 교차 탐색한 뒤 실제 물성 실험(질감·마찰감·투명도)을 거쳐 대표 홀드 컬렉션과 전용 시그니처 볼트 아이덴티티를 구축하고, 브랜드 웹과 체험형 전시로 확장했습니다.',
+        externalUrl: 'https://cre8-26-2.vercel.app'
+      },
+      {
+        num: '06',
+        id: 'chair-a',
+        title: 'CHAIR - A',
+        subtitle: 'Appendix · Camping Product',
+        filterGroup: 'Product',
+        type: 'Team Project',
+        role: 'Product Design 80%',
+        date: '2022.11 ~ 2022.12',
+        focus: 'Convertible Camping Chair',
+        imagePath: 'images/06-chair-a.jpg',
+        accent: 'from-stone-900 via-emerald-950 to-neutral-900',
+        summary: '이동할 때는 백패킹 보조 캐리어로, 머무를 때는 캠핑 의자로 변형되는 다기능 캠핑 체어입니다.',
+        background: '캠핑 의자는 야영하는 순간에만 쓰이고 이동 중에는 부피만 차지하는 짐이 된다는 점에 주목해, 이동 시간에도 캠퍼의 동반자가 될 수 있는 구조를 고민했습니다.',
+        solution: '한국의 전통 지게(A-frame carrier) 구조에서 모티브를 얻어 캠퍼의 이동·야영 루틴에 맞춰 세 가지 형태로 변형되는 접이식 체어를 설계했습니다.'
+      }
+    ];
+
+    const SKILLS = {
+      'Design Tools': [
+        { name: 'Rhino', level: 4 },
+        { name: 'Keyshot', level: 3 },
+        { name: 'Illustrator', level: 2 },
+        { name: 'Figma', level: 4 }
+      ],
+      'AI Tools': [
+        { name: 'Higgsfield', level: 3 },
+        { name: 'Vizcom', level: 3 },
+        { name: 'Claude', level: 3 },
+        { name: 'ChatGPT', level: 4 }
+      ]
+    };
+
+    const EMAIL = 'peter52475707@gmail.com';
+    let activeFilter = 'all';
+
+    const gridEl = document.getElementById('project-grid');
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const modalEl = document.getElementById('project-modal');
+    const toastEl = document.getElementById('toast');
+
+    function renderSkills() {
+      const container = document.getElementById('skills-container');
+      container.innerHTML = Object.entries(SKILLS).map(([group, items]) => `
+        <div>
+          <p class="text-xs font-semibold text-neutral-400">${group}</p>
+          <ul class="mt-2.5 space-y-2">
+            ${items.map((item) => {
+              const dots = Array.from({ length: 5 }, (_, i) =>
+                `<span class="h-2 w-2 rounded-full ${i < item.level ? 'bg-neutral-900' : 'bg-neutral-200'}"></span>`
+              ).join('');
+              return `
+                <li class="flex items-center justify-between text-sm text-neutral-700">
+                  <span>${item.name}</span>
+                  <span class="flex items-center gap-1.5">${dots}</span>
+                </li>
+              `;
+            }).join('')}
+          </ul>
+        </div>
+      `).join('');
+    }
+
+    function renderVisualBox(project, isModal = false) {
+      const textTone = project.lightCard ? 'text-neutral-800' : 'text-white';
+      const subTone = project.lightCard ? 'text-neutral-500' : 'text-white/70';
+      const aspectClass = isModal ? 'aspect-[16/9]' : 'aspect-[4/3]';
+      return `
+        <div class="relative ${aspectClass} w-full overflow-hidden rounded-xl bg-gradient-to-br ${project.accent}">
+          <div class="flex h-full w-full flex-col justify-between p-5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold tracking-widest ${subTone}">${project.num}</span>
+              <span class="rounded-full border border-current/20 px-2.5 py-0.5 text-[10px] font-medium ${subTone}">
+                ${project.subtitle}
+              </span>
+            </div>
+            <div>
+              <p class="text-2xl font-extrabold tracking-tight ${textTone}">${project.title}</p>
+              <p class="mt-1 text-[11px] ${subTone}">${isModal ? `이미지 파일 경로: ${project.imagePath}` : project.focus}</p>
+            </div>
+          </div>
+          <img
+            src="${project.imagePath}"
+            alt="${project.title}"
+            class="absolute inset-0 h-full w-full object-cover"
+            onerror="this.style.display='none'"
+          />
+        </div>
+      `;
+    }
+
+    function renderProjects() {
+      const filtered = activeFilter === 'all'
+        ? PROJECTS
+        : PROJECTS.filter((p) => p.filterGroup === activeFilter);
+
+      gridEl.innerHTML = filtered.map((project) => `
+        <article
+          data-id="${project.id}"
+          class="project-card group cursor-pointer rounded-2xl border border-neutral-200 bg-white p-4 shadow-sm hover:shadow-md"
+        >
+          ${renderVisualBox(project, false)}
+          <div class="mt-4 flex items-center justify-between text-xs text-neutral-500">
+            <span class="font-semibold text-neutral-800">${project.num} · ${project.title}</span>
+            <span>${project.date.split(' ')[0]}</span>
+          </div>
+          <p class="mt-1 text-xs font-medium text-neutral-400">${project.subtitle}</p>
+          <p class="mt-2 line-clamp-2 text-sm leading-relaxed text-neutral-600">
+            ${project.summary}
+          </p>
+        </article>
+      `).join('');
+    }
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeFilter = btn.dataset.filter;
+        filterBtns.forEach((b) => {
+          const isSelected = b.dataset.filter === activeFilter;
+          b.className = isSelected
+            ? 'filter-btn rounded-full bg-neutral-900 px-3.5 py-1.5 text-xs font-medium text-white transition'
+            : 'filter-btn rounded-full border border-neutral-200 bg-white px-3.5 py-1.5 text-xs font-medium text-neutral-600 transition hover:border-neutral-400';
+        });
+        renderProjects();
+      });
+    });
+
+    gridEl.addEventListener('click', (e) => {
+      const card = e.target.closest('.project-card');
+      if (!card) return;
+      const project = PROJECTS.find((p) => p.id === card.dataset.id);
+      if (!project) return;
+
+      document.getElementById('modal-num').textContent = project.num;
+      document.getElementById('modal-category').textContent = project.subtitle;
+      document.getElementById('modal-type').textContent = project.type;
+      document.getElementById('modal-title').textContent = project.title;
+      document.getElementById('modal-summary').textContent = project.summary;
+      document.getElementById('modal-role').textContent = project.role;
+      document.getElementById('modal-date').textContent = project.date;
+      document.getElementById('modal-focus').textContent = project.focus;
+      document.getElementById('modal-background').textContent = project.background;
+      document.getElementById('modal-solution').textContent = project.solution;
+      document.getElementById('modal-image-box').innerHTML = renderVisualBox(project, true);
+
+      const linkWrap = document.getElementById('modal-link-wrap');
+      const extLink = document.getElementById('modal-ext-link');
+      if (project.externalUrl) {
+        extLink.href = project.externalUrl;
+        linkWrap.classList.remove('hidden');
+      } else {
+        linkWrap.classList.add('hidden');
+      }
+
+      modalEl.classList.remove('hidden');
+      modalEl.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    });
+
+    function closeModal() {
+      modalEl.classList.add('hidden');
+      modalEl.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('modal-close-btn').addEventListener('click', closeModal);
+    modalEl.addEventListener('click', (e) => {
+      if (e.target === modalEl) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modalEl.classList.contains('hidden')) closeModal();
+    });
+
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    let toastTimer = null;
+    function copyEmail() {
+      const showCopiedToast = () => {
+        toastEl.classList.remove('opacity-0', 'translate-y-4');
+        toastEl.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.add('opacity-0', 'translate-y-4');
+          toastEl.classList.remove('opacity-100', 'translate-y-0');
+        }, 2200);
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(EMAIL).then(showCopiedToast).catch(() => {
+          fallbackCopy(EMAIL, showCopiedToast);
+        });
+      } else {
+        fallbackCopy(EMAIL, showCopiedToast);
+      }
+    }
+
+    function fallbackCopy(text, onDone) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        onDone();
+      } finally {
+        document.body.removeChild(textarea);
+      }
+    }
+
+    document.getElementById('copy-email-btn').addEventListener('click', copyEmail);
+
+    renderSkills();
+    renderProjects();
+  </script>
+</body>
+</html>
