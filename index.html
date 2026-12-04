@@ -68,10 +68,10 @@
           <p class="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-500">
             2026 Design Portfolio · Industrial &amp; UX Design
           </p>
-          <h1 class="mt-4 text-4xl font-extrabold tracking-tight text-neutral-900 sm:text-6xl sm:leading-[1.05]">
+          <h1 class="mt-4 text-5xl font-extrabold tracking-tighter text-neutral-900 sm:text-7xl lg:text-[5.25rem] lg:leading-[0.98]">
             QUESTION THE<br />FAMILIAR
           </h1>
-          <p class="mt-6 max-w-2xl text-base leading-relaxed text-neutral-600 sm:text-lg">
+          <p class="mt-5 max-w-2xl text-xs leading-relaxed text-neutral-500">
             익숙한 제품과 환경도 당연하게 받아들이기보다 왜 이런 방식이어야 하는지 질문하며 구조적으로 바라봅니다. 인터랙션, 형태, 공간, 소재를 연결해 새로운 디자인 경험으로 발전시키는 디자이너 강민서입니다.
           </p>
         </div>
@@ -501,7 +501,7 @@
     function renderVisualBox(project, isModal = false) {
       const textTone = project.lightCard ? 'text-neutral-800' : 'text-white';
       const subTone = project.lightCard ? 'text-neutral-500' : 'text-white/70';
-      const aspectClass = isModal ? 'aspect-[16/9]' : 'aspect-[4/3]';
+      const aspectClass = 'aspect-video';
       return `
         <div class="relative ${aspectClass} w-full overflow-hidden rounded-xl bg-gradient-to-br ${project.accent}">
           <div class="flex h-full w-full flex-col justify-between p-5">
