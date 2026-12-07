@@ -133,7 +133,7 @@
     <!-- About 섹션 (PDF 3p 내용 전체 반영) -->
     <section id="about" class="scroll-mt-20 border-t border-neutral-200 py-14 sm:py-20">
       <div class="overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-sm">
-        <div class="grid grid-cols-1 lg:grid-cols-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 lg:items-center">
           <!-- 좌측 다크 철학 패널 -->
           <div class="flex flex-col justify-between bg-neutral-900 p-8 text-white sm:p-10 lg:col-span-5">
             <div>
@@ -267,6 +267,104 @@
     &copy; 2026 Kang Minseo. All rights reserved.
   </footer>
 
+  <!-- 프로젝트 세부사항 전체 페이지 뷰 -->
+  <section id="project-detail-page" class="hidden min-h-screen bg-[#f7f7f6] pb-20">
+    <div class="sticky top-0 z-40 border-b border-neutral-200/80 bg-[#f7f7f6]/90 backdrop-blur-md">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+        <button
+          id="detail-back-btn"
+          type="button"
+          class="inline-flex items-center gap-2 rounded-full border border-neutral-300 bg-white px-4 py-1.5 text-xs font-semibold text-neutral-800 transition hover:border-neutral-900"
+        >
+          ← 목록으로 돌아가기
+        </button>
+        <span id="detail-top-label" class="text-xs font-semibold uppercase tracking-widest text-neutral-400"></span>
+      </div>
+    </div>
+
+    <div class="mx-auto max-w-5xl px-6 pt-12">
+      <div class="flex flex-wrap items-center gap-2 text-xs font-medium text-neutral-500">
+        <span id="detail-num" class="font-bold text-neutral-900"></span>
+        <span>·</span>
+        <span id="detail-category" class="rounded-full bg-neutral-200/70 px-3 py-1 text-neutral-800"></span>
+        <span id="detail-type"></span>
+      </div>
+
+      <h1 id="detail-title" class="mt-4 text-4xl font-extrabold tracking-tight text-neutral-900 sm:text-5xl"></h1>
+      <p id="detail-summary" class="mt-4 max-w-3xl text-base leading-relaxed text-neutral-600 sm:text-lg"></p>
+
+      <div class="mt-8 grid grid-cols-1 gap-4 rounded-2xl border border-neutral-200 bg-white p-5 text-sm sm:grid-cols-3">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-neutral-400">Role</p>
+          <p id="detail-role" class="mt-1 font-medium text-neutral-900"></p>
+        </div>
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-neutral-400">Date</p>
+          <p id="detail-date" class="mt-1 font-medium text-neutral-900"></p>
+        </div>
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-neutral-400">Focus</p>
+          <p id="detail-focus" class="mt-1 font-medium text-neutral-900"></p>
+        </div>
+      </div>
+
+      <div id="detail-hero-box" class="mt-8 overflow-hidden rounded-3xl border border-neutral-200 shadow-sm"></div>
+
+      <div class="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
+        <div class="rounded-2xl border border-neutral-200 bg-white p-6 sm:p-8">
+          <p class="text-xs font-semibold uppercase tracking-widest text-neutral-400">01 · Problem &amp; Context</p>
+          <h2 class="mt-2 text-lg font-bold text-neutral-900">Background</h2>
+          <p id="detail-background" class="mt-3 text-sm leading-relaxed text-neutral-600 sm:text-base"></p>
+        </div>
+        <div class="rounded-2xl border border-neutral-200 bg-white p-6 sm:p-8">
+          <p class="text-xs font-semibold uppercase tracking-widest text-neutral-400">02 · Approach</p>
+          <h2 class="mt-2 text-lg font-bold text-neutral-900">Design Concept &amp; Solution</h2>
+          <p id="detail-solution" class="mt-3 text-sm leading-relaxed text-neutral-600 sm:text-base"></p>
+        </div>
+      </div>
+
+      <div id="detail-gallery-wrap" class="mt-12">
+        <div class="flex items-end justify-between border-b border-neutral-200 pb-3">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-neutral-400">Step by Step</p>
+            <h3 class="mt-1 text-xl font-bold tracking-tight text-neutral-900">Project Process</h3>
+          </div>
+          <span class="text-xs text-neutral-400">PDF 포트폴리오 프로세스</span>
+        </div>
+        <div id="detail-gallery" class="mt-6 space-y-6"></div>
+      </div>
+
+      <div id="detail-link-wrap" class="mt-8 hidden">
+        <a
+          id="detail-ext-link"
+          href="https://cre8-26-2.vercel.app"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 rounded-full bg-neutral-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-neutral-800"
+        >
+          프로젝트 웹사이트 바로가기 ↗
+        </a>
+      </div>
+
+      <div class="mt-14 flex items-center justify-between border-t border-neutral-200 pt-8">
+        <button
+          id="detail-prev-btn"
+          type="button"
+          class="rounded-full border border-neutral-300 bg-white px-5 py-2.5 text-xs font-semibold text-neutral-800 transition hover:border-neutral-900"
+        >
+          ← 이전 프로젝트
+        </button>
+        <button
+          id="detail-next-btn"
+          type="button"
+          class="rounded-full border border-neutral-300 bg-white px-5 py-2.5 text-xs font-semibold text-neutral-800 transition hover:border-neutral-900"
+        >
+          다음 프로젝트 →
+        </button>
+      </div>
+    </div>
+  </section>
+
   <!-- 프로젝트 상세 모달 -->
   <div
     id="project-modal"
@@ -275,23 +373,34 @@
     aria-modal="true"
     aria-labelledby="modal-title"
   >
-    <div class="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-3xl bg-white p-6 shadow-2xl sm:p-8">
-      <button
-        id="modal-close-btn"
-        type="button"
-        aria-label="닫기"
-        class="sticky float-right top-0 z-10 rounded-full border border-neutral-200 bg-white p-2 text-neutral-500 transition hover:bg-neutral-100 hover:text-neutral-900"
-      >
-        <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-        </svg>
-      </button>
+    <div class="relative max-h-[90vh] w-full max-w-5xl overflow-y-auto rounded-3xl bg-white p-6 shadow-2xl sm:p-10">
+      <div class="sticky top-0 z-20 -mx-2 mb-4 flex flex-wrap items-center justify-between gap-3 bg-white/95 px-2 py-2 backdrop-blur-sm">
+        <div class="flex flex-wrap items-center gap-2 text-xs font-medium text-neutral-500">
+          <span id="modal-num" class="font-bold text-neutral-900"></span>
+          <span>·</span>
+          <span id="modal-category" class="rounded-full bg-neutral-100 px-3 py-1 text-neutral-700"></span>
+          <span id="modal-type"></span>
+        </div>
 
-      <div class="flex flex-wrap items-center gap-2 text-xs font-medium text-neutral-500">
-        <span id="modal-num" class="font-bold text-neutral-900"></span>
-        <span>·</span>
-        <span id="modal-category" class="rounded-full bg-neutral-100 px-3 py-1 text-neutral-700"></span>
-        <span id="modal-type"></span>
+        <div class="flex items-center gap-2">
+          <button
+            id="modal-detail-btn"
+            type="button"
+            class="inline-flex items-center gap-1.5 rounded-full bg-neutral-900 px-4 py-1.5 text-xs font-semibold text-white transition hover:bg-neutral-700"
+          >
+            Project Process →
+          </button>
+          <button
+            id="modal-close-btn"
+            type="button"
+            aria-label="닫기"
+            class="rounded-full border border-neutral-200 bg-white p-2 text-neutral-500 transition hover:bg-neutral-100 hover:text-neutral-900"
+          >
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
       </div>
 
       <h3 id="modal-title" class="mt-3 text-2xl font-extrabold tracking-tight text-neutral-900 sm:text-3xl"></h3>
@@ -367,7 +476,37 @@
         accent: 'from-[#535459] via-[#6e403e] to-[#964F4C]',
         summary: '복잡한 인터페이스로 진입장벽이 높았던 신디사이저를 직관적인 신체 인터랙션으로 재해석해, 초보자도 쉽게 음악을 만들고 편집할 수 있는 새로운 음악 제작 경험을 제안했습니다.',
         background: '기존 신디사이저는 수많은 노브와 케이블, 난해한 인터페이스로 인해 처음 접하는 입문자가 이해하고 조작하기 어렵다는 높은 진입장벽을 가지고 있었습니다.',
-        solution: '반복되는 전자음악의 사운드 구조에서 영감을 받아 컨베이어 벨트와 트랙 이미지를 제품 형태에 적용했습니다. Press(Taping), Rotate(Wheel), Slide 같은 직관적 손동작 인터랙션과 단계적 모바일 UI 가이드를 결합했습니다.'
+        solution: '반복되는 전자음악의 사운드 구조에서 영감을 받아 컨베이어 벨트와 트랙 이미지를 제품 형태에 적용했습니다. Press(Taping), Rotate(Wheel), Slide 같은 직관적 손동작 인터랙션과 단계적 모바일 UI 가이드를 결합했습니다.',
+        processSteps: [
+          {
+            step: '01',
+            tag: 'Background',
+            title: '복잡한 신디사이저의 진입장벽 낮추기',
+            desc: '기존 신디사이저는 복잡한 노브와 케이블 연결 방식으로 인해 음악 제작에 관심이 있는 초보자나 입문자가 쉽게 이해하고 다루기 어려웠습니다.',
+            image: 'images/01-troop-p1.jpg'
+          },
+          {
+            step: '02',
+            tag: 'Design Concept',
+            title: 'Visual Motif — Rhythm of Repetition',
+            desc: '짧은 사운드와 비트가 반복·중첩되는 전자음악의 구조를 컨베이어 벨트와 경기장 트랙의 연속적인 순환 이미지로 시각화했습니다. (#964F4C · #C0C2BF · #535459)',
+            image: 'images/01-troop-p2.jpg'
+          },
+          {
+            step: '03',
+            tag: 'Product & App UI',
+            title: '형태와 단계적 모바일 가이드의 결합',
+            desc: '트랙 라인을 제품 외형에 적용하고, 사운드 선택과 트랙 상태를 직관적으로 안내하는 단계별 애플리케이션 UI를 함께 설계했습니다.',
+            image: 'images/01-troop-p3.jpg'
+          },
+          {
+            step: '04',
+            tag: 'Interaction & Spec',
+            title: 'Sliding · Taping · Wheel 인터랙션',
+            desc: '볼륨 조절(Sliding), 리듬 입력(Taping), 트랙 선택(Wheel) 손동작에 LED가 즉각 반응하도록 설계하고 사용 매뉴얼과 패키지로 완성했습니다.',
+            image: 'images/01-troop-p4.jpg'
+          }
+        ]
       },
       {
         num: '02',
@@ -383,7 +522,37 @@
         accent: 'from-slate-900 via-blue-950 to-indigo-900',
         summary: '혼자만의 자유를 원하면서도 타인과 연결되고 싶은 1인 가구의 상반된 니즈에서 출발해, AR 글래스와 공간감 있는 사운드로 같은 공간을 공유하는 듯한 경험을 제안했습니다.',
         background: '1·2인 가구 대상 정량·정성 리서치(설문, 7점 리커트 척도, 포토 다이어리) 결과, "자유롭게 혼자 있고 싶지만 완전히 혼자이고 싶지는 않다"는 핵심 인사이트를 도출했습니다.',
-        solution: '일반 안경에 가까운 부담 없는 AR 글래스 형태를 디자인하고, 가상 공유 공간 ROOM에서 콘텐츠를 함께 보며 사운드 패닝과 AR 이모티콘으로 잔잔한 존재감을 주고받도록 설계했습니다.'
+        solution: '일반 안경에 가까운 부담 없는 AR 글래스 형태를 디자인하고, 가상 공유 공간 ROOM에서 콘텐츠를 함께 보며 사운드 패닝과 AR 이모티콘으로 잔잔한 존재감을 주고받도록 설계했습니다.',
+        processSteps: [
+          {
+            step: '01',
+            tag: 'Background',
+            title: '1인 가구의 상반된 두 가지 니즈',
+            desc: '원하는 대로 시간과 공간을 쓰는 자유로움을 원하면서도, 적막을 채워줄 사람의 기척과 연결감을 동시에 필요로 하는 1인 가구의 생활 패턴에 주목했습니다.',
+            image: 'images/02-alonus-p1.jpg'
+          },
+          {
+            step: '02',
+            tag: 'Quantitative Research',
+            title: '1·2차 설문 및 사용자 유형화',
+            desc: '20~39세 1·2인 가구 대상 설문과 7점 리커트 척도 조사를 통해 소비·여가 성향을 분석하고, 감성&고립형·기능&소통형·혁신 소비자 3가지 유형을 도출했습니다.',
+            image: 'images/02-alonus-p2.jpg'
+          },
+          {
+            step: '03',
+            tag: 'Qualitative Research',
+            title: '심층 인터뷰 & 포토 다이어리',
+            desc: '실제 생활 공간 관찰과 Affinity Diagram 종합을 통해 "혼자만의 자유를 해치지 않으면서 함께 있는 듯한 잔잔한 존재감"이라는 핵심 인사이트를 정의했습니다.',
+            image: 'images/02-alonus-p3.jpg'
+          },
+          {
+            step: '04',
+            tag: 'Design Concept & Product',
+            title: '공유 공간 ‘ROOM’ & AR 글래스',
+            desc: '콘텐츠를 중심으로 친구들과 연결되는 가상 공간 ROOM을 기획하고, 일반 안경에 가까운 AR 글래스와 사운드 패닝·AR 이모티콘 인터랙션을 구현했습니다.',
+            image: 'images/02-alonus-p4.jpg'
+          }
+        ]
       },
       {
         num: '03',
@@ -400,7 +569,37 @@
         lightCard: true,
         summary: '기계적이고 강한 인상을 주는 기존 데스크톱 PC를 생활 공간과 자연스럽게 어우러지는 가구 같은 오브제로 다시 바라본 프로젝트입니다.',
         background: '강한 RGB 조명과 투박한 기계적 형태의 기존 데스크톱 PC는 일상적인 주거 인테리어와 시각적으로 충돌하는 경우가 많았습니다.',
-        solution: 'Contextual(공간 조화), Intimate(친숙함), Comfort(차분함)을 키워드로 외부 조작부와 상태 표시를 최소화하고, 내부 접근 구조와 측면을 깔끔하게 분리해 생활 공간에 자연스럽게 스며드는 PC 케이스를 완성했습니다.'
+        solution: 'Contextual(공간 조화), Intimate(친숙함), Comfort(차분함)을 키워드로 외부 조작부와 상태 표시를 최소화하고, 내부 접근 구조와 측면을 깔끔하게 분리해 생활 공간에 자연스럽게 스며드는 PC 케이스를 완성했습니다.',
+        processSteps: [
+          {
+            step: '01',
+            tag: 'Background',
+            title: '주거 공간과 충돌하는 기존 데스크톱 PC',
+            desc: '화려한 RGB 조명과 기계적인 외관의 기존 PC는 방 안 인테리어에서 지나치게 두드러져 일상 가구와 자연스럽게 어울리기 어려웠습니다.',
+            image: 'images/03-soom-p1.jpg'
+          },
+          {
+            step: '02',
+            tag: 'Design Direction',
+            title: 'Contextual · Intimate · Comfort',
+            desc: '공간과의 조화, 친숙한 인상, 편안하고 차분한 분위기를 3대 디자인 방향으로 설정해 전자기기보다 생활 오브제에 가까운 인상을 목표로 잡았습니다.',
+            image: 'images/03-soom-p2.jpg'
+          },
+          {
+            step: '03',
+            tag: 'Form & Context',
+            title: 'PC as a Living Object',
+            desc: '데스크톱 본연의 성능과 기능은 유지하면서도 책상 아래나 거실 한켠에 가구처럼 편안하게 놓일 수 있는 절제된 비례와 톤을 설계했습니다.',
+            image: 'images/03-soom-p3.jpg'
+          },
+          {
+            step: '04',
+            tag: 'Product Detail',
+            title: 'Simple Outside, Functional Inside',
+            desc: '전면 상태 표시와 조작부, 측면 포트, 분리형 내부 접근 구조를 정교하게 나누어 평소에는 간결하고 관리 시에는 편리한 구조를 완성했습니다.',
+            image: 'images/03-soom-p4.jpg'
+          }
+        ]
       },
       {
         num: '04',
@@ -416,7 +615,37 @@
         accent: 'from-zinc-800 via-neutral-700 to-amber-500',
         summary: '책상 위의 혼잡을 단순 수납 문제가 아닌 물건과 작업 영역이 한 평면에 겹치는 공간 구조 문제로 보고, 책상 주변에 새로운 수납 계층을 만드는 데스크 오거나이저입니다.',
         background: '책상을 A–F 영역으로 사용 빈도와 흐름에 따라 매핑(DeskMapping)한 결과, 빈도가 가장 높은 중심 작업 영역(D, 60~80%)과 주변 수납이 겹치며 혼잡이 발생함을 확인했습니다.',
-        solution: '스테인리스 판재 레이저 커팅, 절곡, 탭 가공 및 마감까지 직접 프로토타이핑하여 데스크 매트 매거진 랙(Desk Mat Magazine Rack)과 케이블 오거나이저(Cable Organizer) 시스템을 구현했습니다.'
+        solution: '스테인리스 판재 레이저 커팅, 절곡, 탭 가공 및 마감까지 직접 프로토타이핑하여 데스크 매트 매거진 랙(Desk Mat Magazine Rack)과 케이블 오거나이저(Cable Organizer) 시스템을 구현했습니다.',
+        processSteps: [
+          {
+            step: '01',
+            tag: 'Background',
+            title: 'Desk as a Midtown',
+            desc: '도시가 지상 교통 혼잡을 지하·입체 인프라로 분산시키듯, 책상 위의 혼잡도 하나의 평면이 아닌 책상 주변의 입체 영역으로 분산하는 발상에서 출발했습니다.',
+            image: 'images/04-midtown-p1.jpg'
+          },
+          {
+            step: '02',
+            tag: 'DeskMapping',
+            title: 'A–F 영역별 사용 빈도 및 작업 흐름 분석',
+            desc: '책상을 6개 구역으로 나누어 관찰한 결과, 인터랙션의 60~80%가 집중되는 중심 작업 영역(D)과 수납 물건이 겹치며 혼잡이 발생함을 확인했습니다.',
+            image: 'images/04-midtown-p2.jpg'
+          },
+          {
+            step: '03',
+            tag: 'Prototyping Process',
+            title: '소프트 목업부터 스테인리스 금속 가공까지',
+            desc: '아이디어 목업으로 비례를 검토한 뒤 3D 모델링과 도면을 작성하고, 스테인리스 레이저 커팅·절곡·연마·탭 가공·도색을 거쳐 실물 프로토타입을 제작했습니다.',
+            image: 'images/04-midtown-p3.jpg'
+          },
+          {
+            step: '04',
+            tag: 'Final Product',
+            title: 'Magazine Rack & Cable Organizer',
+            desc: '서류·노트를 책상 가장자리로 정리하는 Desk Mat Magazine Rack과 전원·케이블을 작업 동선 안에서 깔끔하게 정리하는 Cable Organizer를 완성했습니다.',
+            image: 'images/04-midtown-p4.jpg'
+          }
+        ]
       },
       {
         num: '05',
@@ -433,7 +662,37 @@
         summary: '형태와 재질이 유사하게 표준화된 클라이밍 홀드를 손과 신체가 직접 경험하는 촉각적 오브제로 재정의하고, AI 탐색과 실제 CMF 소재 실험을 결합한 프로젝트입니다.',
         background: '실내 클라이밍 홀드가 원색과 거친 플라스틱 중심으로 획일화되면서, 자연 암벽에서 느끼던 다양한 물성과 촉각의 차이가 사라졌다는 문제의식에서 출발했습니다.',
         solution: 'AI로 형태와 표면 변수를 교차 탐색한 뒤 실제 물성 실험(질감·마찰감·투명도)을 거쳐 대표 홀드 컬렉션과 전용 시그니처 볼트 아이덴티티를 구축하고, 브랜드 웹과 체험형 전시로 확장했습니다.',
-        externalUrl: 'https://cre8-26-2.vercel.app'
+        externalUrl: 'https://cre8-26-2.vercel.app',
+        processSteps: [
+          {
+            step: '01',
+            tag: 'Background',
+            title: 'Why should every climbing hold feel the same?',
+            desc: '루트 구분을 위한 원색과 획일화된 플라스틱 질감에서 벗어나, 클라이밍 홀드를 손과 신체가 직접 만나는 촉각적 인터페이스로 다시 정의했습니다.',
+            image: 'images/05-grit-p1.jpg'
+          },
+          {
+            step: '02',
+            tag: 'AI Experiment',
+            title: '형태·소재·표면 변수의 교차 탐색',
+            desc: '제작 방식의 한계에 얽매이지 않고 AI 도구를 활용해 다양한 조형, 표면 질감, 투명도, 색감 조합을 폭넓게 실험했습니다.',
+            image: 'images/05-grit-p2.jpg'
+          },
+          {
+            step: '03',
+            tag: 'Physical Experiment',
+            title: '디지털 이미지를 실제 물성으로 검증',
+            desc: '다양한 레진·석고·섬유·코팅 재료를 조합해 실제 손끝에 닿는 마찰감, 경도, 표면 온도와 질감의 차이를 직접 제작해 비교했습니다.',
+            image: 'images/05-grit-p3.jpg'
+          },
+          {
+            step: '04',
+            tag: 'Collection & Exhibition',
+            title: '시그니처 볼트 · 브랜드 웹 · 체험형 전시',
+            desc: '최종 홀드 컬렉션과 로고가 각인된 전용 볼트를 완성하고, 온라인 아카이브 웹(cre8-26-2.vercel.app) 및 관람객이 직접 만져보는 전시로 확장했습니다.',
+            image: 'images/05-grit-p4.jpg'
+          }
+        ]
       },
       {
         num: '06',
@@ -449,7 +708,23 @@
         accent: 'from-stone-900 via-emerald-950 to-neutral-900',
         summary: '이동할 때는 백패킹 보조 캐리어로, 머무를 때는 캠핑 의자로 변형되는 다기능 캠핑 체어입니다.',
         background: '캠핑 의자는 야영하는 순간에만 쓰이고 이동 중에는 부피만 차지하는 짐이 된다는 점에 주목해, 이동 시간에도 캠퍼의 동반자가 될 수 있는 구조를 고민했습니다.',
-        solution: '한국의 전통 지게(A-frame carrier) 구조에서 모티브를 얻어 캠퍼의 이동·야영 루틴에 맞춰 세 가지 형태로 변형되는 접이식 체어를 설계했습니다.'
+        solution: '한국의 전통 지게(A-frame carrier) 구조에서 모티브를 얻어 캠퍼의 이동·야영 루틴에 맞춰 세 가지 형태로 변화하는 접이식 체어를 설계했습니다.',
+        processSteps: [
+          {
+            step: '01',
+            tag: 'Background',
+            title: 'Furniture Only at the Campsite',
+            desc: '야영 순간에만 쓰이고 이동 중에는 무거운 짐이 되는 기존 캠핑 의자의 한계를 넘어, 이동 시간에도 제 역할을 하는 캠핑 가구를 목표로 삼았습니다.',
+            image: 'images/06-chair-a-p1.jpg'
+          },
+          {
+            step: '02',
+            tag: 'Structure & Form',
+            title: '한국의 지게(A-Frame Carrier)에서 얻은 해답',
+            desc: '전통 지게의 하중 분산 원리와 접이식 프레임을 결합해, 백패킹 보조 캐리어·캠핑 체어·수납 폴딩 등 캠퍼의 루틴에 맞춘 3가지 변형 구조를 완성했습니다.',
+            image: 'images/06-chair-a-p2.jpg'
+          }
+        ]
       }
     ];
 
@@ -470,6 +745,7 @@
 
     const EMAIL = 'peter52475707@gmail.com';
     let activeFilter = 'all';
+    let currentProjectId = null;
 
     const gridEl = document.getElementById('project-grid');
     const filterBtns = document.querySelectorAll('.filter-btn');
@@ -500,28 +776,30 @@
 
     function renderVisualBox(project, isModal = false) {
       const textTone = project.lightCard ? 'text-neutral-800' : 'text-white';
-      const subTone = project.lightCard ? 'text-neutral-500' : 'text-white/70';
+      const subTone = project.lightCard ? 'text-neutral-500' : 'text-white/80';
       const aspectClass = 'aspect-video';
       return `
         <div class="relative ${aspectClass} w-full overflow-hidden rounded-xl bg-gradient-to-br ${project.accent}">
-          <div class="flex h-full w-full flex-col justify-between p-5">
+          <img
+            src="${project.imagePath}"
+            alt="${project.title}"
+            class="absolute inset-0 z-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+            onerror="this.style.display='none'; if(this.nextElementSibling) this.nextElementSibling.style.display='none';"
+            onload="const overlay = this.parentElement.querySelector('.thumb-text-layer'); if(overlay){ overlay.querySelectorAll('.thumb-title').forEach(el => { el.classList.remove('text-neutral-800'); el.classList.add('text-white'); }); overlay.querySelectorAll('.thumb-sub').forEach(el => { el.classList.remove('text-neutral-500'); el.classList.add('text-white/85'); }); }"
+          />
+          <div class="pointer-events-none absolute inset-0 z-10 bg-gradient-to-t from-black/75 via-black/25 to-black/35"></div>
+          <div class="thumb-text-layer relative z-20 flex h-full w-full flex-col justify-between p-5">
             <div class="flex items-center justify-between">
-              <span class="text-xs font-bold tracking-widest ${subTone}">${project.num}</span>
-              <span class="rounded-full border border-current/20 px-2.5 py-0.5 text-[10px] font-medium ${subTone}">
+              <span class="thumb-sub text-xs font-bold tracking-widest ${subTone}">${project.num}</span>
+              <span class="thumb-sub rounded-full border border-current/25 px-2.5 py-0.5 text-[10px] font-medium ${subTone}">
                 ${project.subtitle}
               </span>
             </div>
             <div>
-              <p class="text-2xl font-extrabold tracking-tight ${textTone}">${project.title}</p>
-              <p class="mt-1 text-[11px] ${subTone}">${isModal ? `이미지 파일 경로: ${project.imagePath}` : project.focus}</p>
+              <p class="thumb-title text-2xl font-extrabold tracking-tight ${textTone}">${project.title}</p>
+              <p class="thumb-sub mt-1 text-[11px] ${subTone}">${isModal ? `이미지 파일 경로: ${project.imagePath}` : project.focus}</p>
             </div>
           </div>
-          <img
-            src="${project.imagePath}"
-            alt="${project.title}"
-            class="absolute inset-0 h-full w-full object-cover"
-            onerror="this.style.display='none'"
-          />
         </div>
       `;
     }
@@ -567,6 +845,7 @@
       if (!card) return;
       const project = PROJECTS.find((p) => p.id === card.dataset.id);
       if (!project) return;
+      currentProjectId = project.id;
 
       document.getElementById('modal-num').textContent = project.num;
       document.getElementById('modal-category').textContent = project.subtitle;
@@ -599,6 +878,100 @@
       modalEl.classList.remove('flex');
       document.body.style.overflow = '';
     }
+
+    const headerEl = document.querySelector('header');
+    const mainEl = document.getElementById('top');
+    const footerEl = document.querySelector('footer');
+    const detailPageEl = document.getElementById('project-detail-page');
+
+    function openDetailPage(projectId) {
+      const idx = PROJECTS.findIndex((p) => p.id === projectId);
+      if (idx === -1) return;
+      const project = PROJECTS[idx];
+      currentProjectId = project.id;
+
+      closeModal();
+      headerEl.classList.add('hidden');
+      mainEl.classList.add('hidden');
+      footerEl.classList.add('hidden');
+      detailPageEl.classList.remove('hidden');
+
+      document.getElementById('detail-top-label').textContent = `${project.num} · ${project.title}`;
+      document.getElementById('detail-num').textContent = project.num;
+      document.getElementById('detail-category').textContent = project.subtitle;
+      document.getElementById('detail-type').textContent = project.type;
+      document.getElementById('detail-title').textContent = project.title;
+      document.getElementById('detail-summary').textContent = project.summary;
+      document.getElementById('detail-role').textContent = project.role;
+      document.getElementById('detail-date').textContent = project.date;
+      document.getElementById('detail-focus').textContent = project.focus;
+      document.getElementById('detail-background').textContent = project.background;
+      document.getElementById('detail-solution').textContent = project.solution;
+      document.getElementById('detail-hero-box').innerHTML = renderVisualBox(project, true);
+
+      const galleryEl = document.getElementById('detail-gallery');
+      const steps = project.processSteps || [];
+      galleryEl.innerHTML = steps.map((item) => `
+        <div class="overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-sm">
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+            <div class="flex flex-col justify-center p-6 sm:p-8 lg:col-span-5">
+              <div class="flex items-center gap-2 text-xs font-semibold">
+                <span class="rounded-full bg-neutral-900 px-2.5 py-0.5 text-white">STEP ${item.step}</span>
+                <span class="uppercase tracking-wider text-neutral-400">${item.tag}</span>
+              </div>
+              <h4 class="mt-3 text-lg font-bold tracking-tight text-neutral-900 sm:text-xl">${item.title}</h4>
+              <p class="mt-2.5 text-sm leading-relaxed text-neutral-600">${item.desc}</p>
+            </div>
+            <div class="relative aspect-video bg-neutral-100 lg:col-span-7">
+              <div class="flex h-full w-full flex-col items-center justify-center p-6 text-center text-xs text-neutral-400">
+                <span class="font-semibold text-neutral-500">${project.title} · Step ${item.step}</span>
+                <span class="mt-1">이미지 경로: ${item.image}</span>
+              </div>
+              <img
+                src="${item.image}"
+                alt="${project.title} ${item.title}"
+                class="absolute inset-0 h-full w-full object-cover"
+                onerror="this.style.display='none'"
+              />
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      const dLinkWrap = document.getElementById('detail-link-wrap');
+      const dExtLink = document.getElementById('detail-ext-link');
+      if (project.externalUrl) {
+        dExtLink.href = project.externalUrl;
+        dLinkWrap.classList.remove('hidden');
+      } else {
+        dLinkWrap.classList.add('hidden');
+      }
+
+      const prevProject = PROJECTS[(idx - 1 + PROJECTS.length) % PROJECTS.length];
+      const nextProject = PROJECTS[(idx + 1) % PROJECTS.length];
+      const prevBtn = document.getElementById('detail-prev-btn');
+      const nextBtn = document.getElementById('detail-next-btn');
+      prevBtn.textContent = `← ${prevProject.num} ${prevProject.title}`;
+      nextBtn.textContent = `${nextProject.num} ${nextProject.title} →`;
+      prevBtn.onclick = () => openDetailPage(prevProject.id);
+      nextBtn.onclick = () => openDetailPage(nextProject.id);
+
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    function closeDetailPage() {
+      detailPageEl.classList.add('hidden');
+      headerEl.classList.remove('hidden');
+      mainEl.classList.remove('hidden');
+      footerEl.classList.remove('hidden');
+      const projectsSection = document.getElementById('projects');
+      if (projectsSection) projectsSection.scrollIntoView({ behavior: 'instant' });
+    }
+
+    document.getElementById('modal-detail-btn').addEventListener('click', () => {
+      if (currentProjectId) openDetailPage(currentProjectId);
+    });
+    document.getElementById('detail-back-btn').addEventListener('click', closeDetailPage);
 
     document.getElementById('modal-close-btn').addEventListener('click', closeModal);
     modalEl.addEventListener('click', (e) => {
