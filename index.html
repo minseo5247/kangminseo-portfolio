@@ -133,7 +133,7 @@
     <!-- About 섹션 (PDF 3p 내용 전체 반영) -->
     <section id="about" class="scroll-mt-20 border-t border-neutral-200 py-14 sm:py-20">
       <div class="overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-sm">
-        <div class="grid grid-cols-1 lg:grid-cols-12 lg:items-center">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
           <!-- 좌측 다크 철학 패널 -->
           <div class="flex flex-col justify-between bg-neutral-900 p-8 text-white sm:p-10 lg:col-span-5">
             <div>
@@ -913,7 +913,7 @@
       const steps = project.processSteps || [];
       galleryEl.innerHTML = steps.map((item) => `
         <div class="overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-sm">
-          <div class="grid grid-cols-1 lg:grid-cols-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 lg:items-center">
             <div class="flex flex-col justify-center p-6 sm:p-8 lg:col-span-5">
               <div class="flex items-center gap-2 text-xs font-semibold">
                 <span class="rounded-full bg-neutral-900 px-2.5 py-0.5 text-white">STEP ${item.step}</span>
