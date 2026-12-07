@@ -797,7 +797,7 @@
             </div>
             <div>
               <p class="thumb-title text-2xl font-extrabold tracking-tight ${textTone}">${project.title}</p>
-              <p class="thumb-sub mt-1 text-[11px] ${subTone}">${isModal ? `이미지 파일 경로: ${project.imagePath}` : project.focus}</p>
+              <p class="thumb-sub mt-1 text-[11px] ${subTone}">${project.focus}</p>
             </div>
           </div>
         </div>
@@ -925,7 +925,7 @@
             <div class="relative aspect-video bg-neutral-100 lg:col-span-7">
               <div class="flex h-full w-full flex-col items-center justify-center p-6 text-center text-xs text-neutral-400">
                 <span class="font-semibold text-neutral-500">${project.title} · Step ${item.step}</span>
-                <span class="mt-1">이미지 경로: ${item.image}</span>
+                <span class="mt-1 text-neutral-400">${item.tag}</span>
               </div>
               <img
                 src="${item.image}"
